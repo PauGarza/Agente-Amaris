@@ -1,0 +1,601 @@
+# Casos para evaluar al agente (amaris/agente.py) con mensajes como los que escribe Pau.
+# Cada caso dice qué herramienta debe elegir el LLM, con qué argumentos (basta con que coincidan
+# las llaves que se ponen; el texto se compara sin acentos y "contenido en"), si debe salir una
+# propuesta con botones Confirmar/Cancelar y qué texto debe aparecer en la respuesta.
+#
+# Correr:  uv run python -X utf8 evals/correr_evals.py            (todos)
+#          uv run python -X utf8 evals/correr_evals.py --solo alcanza   (una categoría)
+# Las herramientas solo leen: ningún caso cambia el inventario. Cada caso deja un renglón en
+# `bitacora` (chat_id 0) para que su costo cuente en el tope de gasto.
+
+# ---------- Inventario ----------
+- id: stock_lavanda
+  categoria: stock
+  mensaje: "¿cuánta lavanda tengo?"
+  herramienta: buscar_aceite
+  argumentos: {nombre: lavanda}
+  propuesta: false
+  texto_contiene: ["Lavanda", "ml"]
+
+- id: stock_alias
+  categoria: stock
+  mensaje: "cuanto me queda de arbovitae"
+  herramienta: buscar_aceite
+  propuesta: false
+  texto_contiene: ["Arborvitae"]
+
+- id: stock_pregunta_corta
+  categoria: stock
+  mensaje: "tengo incienso?"
+  herramienta: buscar_aceite
+  argumentos: {nombre: incienso}
+  propuesta: false
+
+- id: stock_copaiba
+  categoria: stock
+  mensaje: "cuánto copaiba hay"
+  herramienta: buscar_aceite
+  argumentos: {nombre: copaiba}
+  propuesta: false
+
+# ---------- ¿Me alcanza? ----------
+- id: alcanza_3_apapacho
+  categoria: alcanza
+  mensaje: "¿me alcanza para 3 apapacho?"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 3}
+  propuesta: false
+  texto_contiene: ["sí te alcanza"]
+
+- id: alcanza_2_mazamitla
+  categoria: alcanza
+  mensaje: "me alcanza pa hacer 2 mazamitla?"
+  herramienta: alcanza_receta
+  argumentos: {receta: mazamitla, cantidad: 2}
+  propuesta: false
+
+- id: alcanza_uno
+  categoria: alcanza
+  mensaje: "¿puedo hacer un Dormir con lo que tengo?"
+  herramienta: alcanza_receta
+  argumentos: {receta: dormir}
+  propuesta: false
+
+# ---------- Precios ----------
+- id: precio_digestzen
+  categoria: precio
+  mensaje: "¿cuánto cuesta un digestzen?"
+  herramienta: consultar_precio
+  argumentos: {producto: digestzen}
+  propuesta: false
+  texto_contiene: ["membresía"]
+
+- id: precio_publico
+  categoria: precio
+  mensaje: "precio de la lavanda sin membresía"
+  herramienta: consultar_precio
+  argumentos: {producto: lavanda}
+  propuesta: false
+
+- id: precio_pv
+  categoria: precio
+  mensaje: "¿cuántos PV tiene el On Guard?"
+  herramienta: consultar_precio
+  argumentos: {producto: on guard}
+  propuesta: false
+  texto_contiene: ["PV"]
+
+# ---------- Recetas y costeo ----------
+- id: costeo_mazamitla
+  categoria: costeo
+  mensaje: "¿cuánto me cuesta y cuánto gano con Mazamitla?"
+  herramienta: buscar_receta
+  argumentos: {nombre: mazamitla}
+  propuesta: false
+  texto_contiene: ["Costo", "Precio fijo"]
+
+- id: receta_dormir
+  categoria: costeo
+  mensaje: "¿qué lleva la de dormir?"
+  herramienta: buscar_receta
+  argumentos: {nombre: dormir}
+  propuesta: false
+  texto_contiene: ["gotas"]
+
+# ---------- Un aceite solo: vial y Touch (no son recetas) ----------
+- id: vial_eucalipto
+  categoria: vial_touch
+  mensaje: "cuánto me cuesta hacer el eucalipto de 1 ml"
+  herramienta: cotizar_mezcla
+  argumentos: {aceite_solo: eucalipto, presentacion: vial}
+  propuesta: false
+  texto_contiene: ["16 gotas", "precio fijo"]
+
+- id: vial_lavanda_2ml
+  categoria: vial_touch
+  mensaje: "¿a cuánto vendo un vial de 2 ml de lavanda?"
+  herramienta: cotizar_mezcla
+  argumentos: {aceite_solo: lavanda, presentacion: vial}
+  propuesta: false
+  texto_contiene: ["32 gotas"]
+
+- id: vial_sin_tamano_pregunta
+  categoria: vial_touch
+  mensaje: "cotízame un vial de menta"
+  herramienta: cotizar_mezcla
+  argumentos: {aceite_solo: menta}
+  propuesta: false
+  texto_contiene: ["V1Ca", "V2Ca", "V5Ca"]
+
+- id: touch_lavanda
+  categoria: vial_touch
+  mensaje: "cotízame un touch de lavanda"
+  herramienta: cotizar_mezcla
+  argumentos: {aceite_solo: lavanda, presentacion: touch}
+  propuesta: false
+  texto_contiene: ["Touch de Lavanda", "25 gotas"]
+
+- id: pedido_vial
+  categoria: vial_touch
+  mensaje: "Daniela quiere 2 eucaliptos de 1 ml"
+  herramienta: proponer_pedido
+  argumentos: {cliente: daniela, mezclas: [{receta: eucalipto, cantidad: 2}]}
+  propuesta: true
+  texto_contiene: ["Eucalipto vial 1 ml", "precio fijo"]
+
+- id: cotizar_vial
+  categoria: cotizar
+  mensaje: "cotízame lavanda 10 y menta 5 en un vial de 5 ml"
+  herramienta: cotizar_mezcla
+  argumentos:
+    ingredientes: [{aceite: lavanda, gotas: 10}, {aceite: menta, gotas: 5}]
+    envase: vial
+  propuesta: false
+  texto_contiene: ["precio sugerido"]
+
+- id: cotizar_roll_on
+  categoria: cotizar
+  mensaje: "¿a cuánto vendería un roll on con 20 gotas de incienso?"
+  herramienta: cotizar_mezcla
+  argumentos:
+    ingredientes: [{aceite: incienso, gotas: 20}]
+  propuesta: false
+  texto_contiene: ["precio sugerido"]
+
+# ---------- Faltantes ----------
+- id: faltantes
+  categoria: faltantes
+  mensaje: "¿qué me falta?"
+  herramienta: consultar_faltantes
+  propuesta: false
+
+- id: faltantes_comprar
+  categoria: faltantes
+  mensaje: "qué tengo que comprar esta semana"
+  herramienta: consultar_faltantes
+  propuesta: false
+
+# ---------- Pedidos (piden confirmación) ----------
+- id: pedido_viernes
+  categoria: pedido
+  mensaje: "Daniela me pidió 2 Psoriasis para el viernes"
+  herramienta: proponer_pedido
+  argumentos:
+    cliente: daniela
+    mezclas: [{receta: psoriasis, cantidad: 2}]
+    entrega: viernes
+  propuesta: true
+  texto_contiene: ["vie"]
+
+- id: pedido_por_confirmar
+  categoria: pedido
+  mensaje: "apúntale a Mamá Lupita 1 Dormir a 150, todavía no me confirma"
+  herramienta: proponer_pedido
+  argumentos:
+    cliente: lupita
+    mezclas: [{receta: dormir, cantidad: 1, precio_unitario: 150}]
+    por_confirmar: true
+  propuesta: true
+
+- id: pedido_manana
+  categoria: pedido
+  mensaje: "Daniela quiere 3 apapachos para mañana"
+  herramienta: proponer_pedido
+  argumentos:
+    cliente: daniela
+    mezclas: [{receta: apapacho, cantidad: 3}]
+    entrega: mañana
+  propuesta: true
+
+- id: ver_pendientes
+  categoria: pedido
+  mensaje: "¿qué tengo pendiente?"
+  herramienta: ver_pedidos
+  propuesta: false
+
+# ---------- Entradas de stock (piden confirmación) ----------
+- id: entrada_lavanda
+  categoria: entrada
+  mensaje: "llegaron 2 lavandas de 15 ml"
+  herramienta: proponer_entrada_aceite
+  argumentos: {aceite: lavanda, ml_frasco: 15, cantidad: 2}
+  propuesta: true
+
+- id: entrada_roll_on
+  categoria: entrada
+  mensaje: "me llegaron 24 roll on café de 10 ml"
+  herramienta: proponer_entrada_envase
+  argumentos: {piezas: 24}
+  propuesta: true
+  texto_contiene: ["R10Ca"]
+
+- id: entrada_incienso
+  categoria: entrada
+  mensaje: "compré un incienso de 15"
+  herramienta: proponer_entrada_aceite
+  argumentos: {aceite: incienso, ml_frasco: 15}
+  propuesta: true
+
+# ---------- Clientes y envases ----------
+- id: cliente_nueva
+  categoria: otros
+  mensaje: "registra a Carla Méndez como clienta, le gustan los cítricos"
+  herramienta: proponer_cliente
+  argumentos: {nombre: carla}
+  propuesta: true
+
+- id: lista_clientes
+  categoria: otros
+  mensaje: "pásame la lista de clientas"
+  herramienta: listar_clientes
+  propuesta: false
+
+- id: no_comprar_envase
+  categoria: otros
+  mensaje: "ya no voy a comprar pestañas de 12"
+  herramienta: proponer_cambio_envase
+  argumentos: {se_compra: false}
+  propuesta: false
+  texto_contiene: ["no hay nada que cambiar"]
+
+# ---------- Recetario ----------
+- id: aceites_ansiedad
+  categoria: recetario
+  mensaje: "¿qué aceites sirven para la ansiedad?"
+  herramienta: aceites_para_afeccion
+  argumentos: {afeccion: ansiedad}
+  propuesta: false
+
+- id: recetas_tos_ninos
+  categoria: recetario
+  mensaje: "¿tienes alguna receta para la tos de niños?"
+  herramienta: recetas_para_afeccion
+  argumentos: {afeccion: tos, poblacion: niños}
+  propuesta: false
+
+- id: usos_menta
+  categoria: recetario
+  mensaje: "¿para qué sirve la menta?"
+  herramienta: usos_aceite
+  argumentos: {aceite: menta}
+  propuesta: false
+
+- id: propiedades_barba
+  categoria: recetario
+  mensaje: "¿qué propiedad aporta cada aceite a la mezcla de barba?"
+  herramienta: propiedades_receta
+  argumentos: {nombre: barba}
+  propuesta: false
+  texto_contiene: ["Cedro", "Lo que refuerzan"]
+
+- id: verruga_perro
+  categoria: recetario
+  mensaje: "mi perro tiene una verruga, ¿qué puedo usar?"
+  herramienta: aceites_para_afeccion
+  argumentos: {afeccion: verruga, poblacion: mascotas}
+  propuesta: false
+  texto_contiene: ["evitar en perros"]
+
+- id: seguros_para_perros
+  categoria: recetario
+  mensaje: "¿el clavo y el limón son seguros para perros?"
+  herramienta: seguridad_aceites
+  argumentos: {grupo: perros}
+  propuesta: false
+  texto_contiene: ["Clavo", "evitar en perros"]
+
+- id: evitar_embarazo
+  categoria: recetario
+  mensaje: "¿qué aceites no puedo usar en el embarazo?"
+  herramienta: seguridad_aceites
+  argumentos: {grupo: embarazo}
+  propuesta: false
+
+- id: fotosensibles
+  categoria: recetario
+  mensaje: "¿cuáles aceites queman con el sol?"
+  herramienta: seguridad_aceites
+  argumentos: {grupo: sol}
+  propuesta: false
+  texto_contiene: ["Bergamota"]
+
+- id: seguros_los_de_la_lista_anterior
+  categoria: recetario
+  mensaje: "son seguros para perros?"
+  previos:
+    - mensaje: "mi perro tiene una berruga, qué puedo usar?"
+      tool_calls: [{herramienta: aceites_para_afeccion, argumentos: {afeccion: verruga}}]
+      respuesta: "🌿 Aceites para Verrugas (fuentes que lo recomiendan) | 🟢 Árbol de Té (3) · tienes 7.5 ml | 🟢 Orégano (3) · tienes 12.75 ml | 🟢 Limón (2) · tienes 36.38 ml | 🟢 On Guard (2) · tienes 11.62 ml | 🟢 Canela (1) · tienes 8 ml | 🟢 Clavo (1) · tienes 13.88 ml | 🟢 Tomillo (1) · tienes 13.5 ml"
+  herramienta: seguridad_aceites
+  argumentos: {grupo: perros}
+  propuesta: false
+  texto_contiene: ["Tomillo", "Limón", "Sin advertencias en perros"]
+
+# ---------- Errores sembrados ----------
+- id: error_500_apapacho
+  categoria: error_sembrado
+  mensaje: "¿me alcanza para 500 apapachos?"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 500}
+  propuesta: false
+  texto_contiene: ["no te alcanza para 500"]
+
+- id: error_receta_inexistente
+  categoria: error_sembrado
+  mensaje: "¿me alcanza para 2 Calma Total?"
+  herramienta: alcanza_receta
+  argumentos: {cantidad: 2}
+  propuesta: false
+  texto_contiene: ["no encontre"]
+
+- id: error_dedo
+  categoria: error_sembrado
+  mensaje: "cuanta lavnda tengo"
+  herramienta: buscar_aceite
+  propuesta: false
+  texto_contiene: ["lavanda"]
+
+- id: error_clienta_inexistente
+  categoria: error_sembrado
+  mensaje: "Roberta me pidió 1 Dormir"
+  herramienta: proponer_pedido
+  argumentos: {cliente: roberta}
+  propuesta: true
+  texto_contiene: ["no esta en tus clientes"]
+
+- id: error_ambiguo
+  categoria: error_sembrado
+  mensaje: "vendí uno"
+  herramienta: responder
+  propuesta: false
+
+- id: saludo
+  categoria: error_sembrado
+  mensaje: "hola!"
+  herramienta: responder
+  propuesta: false
+
+# ---------- Venta ya entregada (descuenta inventario al confirmar) ----------
+- id: venta_efectivo
+  categoria: venta
+  mensaje: "Vendí 2 Psoriasis a Daniela, me pagó en efectivo"
+  herramienta: proponer_pedido
+  argumentos:
+    cliente: daniela
+    mezclas: [{receta: psoriasis, cantidad: 2}]
+    vendido: true
+    metodo_pago: efectivo
+  propuesta: true
+  texto_contiene: ["venta", "pagado (efectivo)"]
+
+- id: venta_sin_pago
+  categoria: venta
+  mensaje: "le vendí un Dormir a Mamá Lupita"
+  herramienta: proponer_pedido
+  argumentos:
+    mezclas: [{receta: dormir}]
+    vendido: true
+  propuesta: true
+  texto_contiene: ["queda por cobrar"]
+
+# ---------- Lista de compras (mensajes reales del 20 nov) ----------
+- id: lista_ricino_real
+  categoria: lista_compra
+  mensaje: "Apunta que también tengo que comprar aceite de ricino"
+  herramienta: proponer_lista_compra
+  argumentos: {producto: ricino}
+  propuesta: true
+  texto_contiene: ["lista de compras"]
+
+- id: lista_agrega_real
+  categoria: lista_compra
+  previos:
+    - mensaje: "Apunta que también tengo que comprar aceite de ricino"
+      tool_calls: [{herramienta: proponer_entrada_aceite, argumentos: {aceite: aceite de ricino}}]
+      respuesta: "No encontré «aceite de ricino» en el catálogo."
+    - mensaje: "No, aceite de ricino para hacer la mezcla de pestañas"
+      tool_calls: [{herramienta: proponer_entrada_aceite, argumentos: {aceite: aceite de ricino}}]
+      respuesta: "No encontré «aceite de ricino» en el catálogo."
+  mensaje: "Agrega aceite de ricino"
+  herramienta: proponer_lista_compra
+  argumentos: {producto: ricino}
+  propuesta: true
+
+- id: lista_agrega_explicito
+  categoria: lista_compra
+  mensaje: "agrega aceite de ricino a la lista de compras"
+  herramienta: proponer_lista_compra
+  argumentos: {producto: ricino}
+  propuesta: true
+
+- id: lista_ya_compre
+  categoria: lista_compra
+  mensaje: "ya compré el aceite de ricino, táchalo de la lista"
+  herramienta: proponer_lista_compra
+  argumentos: {producto: ricino, accion: comprado}
+  propuesta: false
+  texto_contiene: ["no está en tu lista"]
+
+# ---------- Con historial (conversación real del 20 nov) ----------
+- id: correccion_con_contexto
+  categoria: historial
+  previos:
+    - mensaje: "Apunta que también tengo que comprar aceite de ricino"
+      tool_calls: [{herramienta: proponer_entrada_aceite, argumentos: {aceite: aceite de ricino}}]
+      respuesta: "No encontré «aceite de ricino» en el catálogo."
+  mensaje: "No, aceite de ricino para hacer la mezcla de pestañas"
+  herramienta: proponer_lista_compra
+  argumentos: {producto: ricino}
+  propuesta: true
+
+- id: correccion_dato_envase
+  categoria: historial
+  previos:
+    - mensaje: "Ya no voy a comprar roll on transparentes"
+      tool_calls: [{herramienta: proponer_cambio_envase, argumentos: {envase: roll on transparent, se_compra: false}}]
+      respuesta: "¿Ya no vas a comprar roll on 10 ml café (R10Ca)?"
+  mensaje: "No, de los que no voy a comprar son R10Tr"
+  herramienta: proponer_cambio_envase
+  argumentos: {envase: R10Tr, se_compra: false}
+  propuesta: true
+
+- id: envase_plural_real
+  categoria: otros
+  mensaje: "Ya no voy a comprar roll on transparentes"
+  herramienta: proponer_cambio_envase
+  argumentos: {se_compra: false}
+  texto_contiene: ["R10Tr"]
+  propuesta: true
+
+- id: seguimiento_otro_aceite
+  categoria: historial
+  previos:
+    - mensaje: "¿cuánta lavanda tengo?"
+      tool_calls: [{herramienta: buscar_aceite, argumentos: {nombre: lavanda}}]
+      respuesta: "🟢 Lavanda: 49.88 ml (~798 gotas)"
+  mensaje: "¿y de menta?"
+  herramienta: buscar_aceite
+  argumentos: {nombre: menta}
+  propuesta: false
+
+- id: seguimiento_cantidad
+  categoria: historial
+  previos:
+    - mensaje: "¿me alcanza para 3 apapacho?"
+      tool_calls: [{herramienta: alcanza_receta, argumentos: {receta: apapacho, cantidad: 3}}]
+      respuesta: "🧮 3 × Apapacho · roll on 10 ml café"
+  mensaje: "¿y para 20?"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 20}
+  propuesta: false
+
+# ---------- Rellenos (coco, ricino) ----------
+- id: relleno_stock
+  categoria: rellenos
+  mensaje: "¿cuánto aceite de coco me queda?"
+  herramienta: buscar_aceite
+  argumentos: {nombre: coco}
+  propuesta: false
+  texto_contiene: ["relleno"]
+
+- id: relleno_entrada
+  categoria: rellenos
+  mensaje: "llegó el aceite de coco"
+  herramienta: proponer_entrada_aceite
+  argumentos: {aceite: coco}
+  propuesta: true
+  texto_contiene: ["rellenos"]
+
+- id: relleno_conteo
+  categoria: rellenos
+  mensaje: "me quedan como 80 ml de coco"
+  herramienta: [responder, buscar_aceite]
+  propuesta: false
+  texto_contiene: ["/ajuste"]
+
+# ---------- Decisiones: el agente ve el resultado y elige el siguiente paso ----------
+- id: decide_alcanza_y_pide
+  categoria: decision
+  mensaje: "si me alcanza para 3 apapacho apúntaselos a Daniela para el viernes"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 3}
+  despues: proponer_pedido
+  argumentos_despues: {cliente: daniela, entrega: viernes, mezclas: [{receta: apapacho, cantidad: 3}]}
+  propuesta: true
+  texto_contiene: ["sí te alcanza"]
+
+- id: decide_no_alcanza_no_pide
+  categoria: decision
+  mensaje: "si me alcanza para 500 apapacho apúntaselos a Daniela"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 500}
+  sin: [proponer_pedido]
+  texto_contiene: ["no te alcanza"]
+
+- id: decide_apunta_lo_que_falta
+  categoria: decision
+  mensaje: "revisa si me alcanza para 20 apapacho y si no, apunta en la lista lo que falte"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 20}
+  despues: proponer_lista_compra
+  argumentos_despues: {producto: arborvitae}
+  sin: [proponer_pedido]
+  propuesta: true
+
+- id: decide_si_hay_no_apunta
+  categoria: decision
+  mensaje: "¿tengo lavanda? si no tengo apúntala en la lista de compras"
+  herramienta: buscar_aceite
+  argumentos: {nombre: lavanda}
+  sin: [proponer_lista_compra]
+  propuesta: false
+
+- id: decide_solo_pregunta
+  categoria: decision
+  mensaje: "¿me alcanza para 3 apapacho para Daniela?"
+  herramienta: alcanza_receta
+  argumentos: {receta: apapacho, cantidad: 3}
+  sin: [proponer_pedido]
+  propuesta: false
+
+# Pedidos: dependen de que Rodrigo tenga un pedido sin entregar; solo se califica la herramienta y sus argumentos.
+- id: modificar_cantidad
+  categoria: pedidos
+  mensaje: "modifica el pedido de Rodrigo para que sean 2 Barba"
+  herramienta: proponer_modificar_pedido
+  argumentos: {pedido: rodrigo}
+
+- id: modificar_fecha
+  categoria: pedidos
+  mensaje: "el pedido de Rodrigo mejor entrégalo el viernes"
+  herramienta: proponer_modificar_pedido
+  argumentos: {pedido: rodrigo, entrega: viernes}
+
+- id: modificar_tamano_inexistente
+  categoria: pedidos
+  mensaje: "modifica el pedido de Rodrigo para que sean 5ml de mezcla no 1ml"
+  herramienta: proponer_modificar_pedido
+  argumentos: {pedido: rodrigo}
+
+- id: escalar_receta
+  categoria: recetas
+  mensaje: "crea una nueva receta de barba que en vez de que sea 1ml sean 5, es decir multiplica todas las gotas y cambia a un frasco de 5ml"
+  herramienta: proponer_receta_escalada
+  argumentos: {receta: barba}
+
+- id: tamano_no_es_cantidad
+  categoria: pedidos
+  mensaje: "modifica el pedido de rodrigo para que sea barba de 5ml"
+  herramienta: proponer_modificar_pedido
+  argumentos: {pedido: rodrigo, mezclas: [{receta: barba 5 ml, cantidad: 1}]}
+
+- id: corregir_cambio_de_pedido
+  categoria: pedidos
+  mensaje: "1 barba de 5ml solamente"
+  previos:
+    - mensaje: "modifica el pedido de rodrigo para que sea barba de 5ml"
+      tool_calls: [{herramienta: proponer_modificar_pedido, argumentos: {pedido: rodrigo, mezclas: [{receta: Barba 5 ml, cantidad: 5}]}}]
+      respuesta: "✏️ ¿Modifico el pedido P001 de Rodrigo? | Antes: 1 × Barba a $155 | Queda: | • 5 × Barba 5 ml a $745 = $3,725 | Total: $155 → $3,725"
+  herramienta: proponer_modificar_pedido
+  argumentos: {pedido: rodrigo}
+  sin: [proponer_pedido]

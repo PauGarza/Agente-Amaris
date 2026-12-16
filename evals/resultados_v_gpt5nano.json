@@ -1,0 +1,1792 @@
+[
+  {
+    "id": "stock_lavanda",
+    "categoria": "stock",
+    "mensaje": "¿cuánta lavanda tengo?",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"lavanda\"}"
+      }
+    ],
+    "respuesta": "🟢 Lavanda: 49.5 ml (~792 gotas)\n• F062 15 ml abierto: 4.5 ml · caja3\n• F113 15 ml cerrado: 15 ml · caja5\n• F125 15 ml cerrado: 15 ml · caja5\n• F126 15 ml cerrado: 15 ml · caja5",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.45,
+    "tokens_entrada": 6771,
+    "tokens_salida": 90,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "stock_alias",
+    "categoria": "stock",
+    "mensaje": "cuanto me queda de arbovitae",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"arbovitae\"}"
+      }
+    ],
+    "respuesta": "🟡 Arborvitae (Árbol de la Vida): 2.29 ml (~36 gotas)\n• F011 5 ml abierto: 2.29 ml · caja1",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.37,
+    "tokens_entrada": 6772,
+    "tokens_salida": 92,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "stock_pregunta_corta",
+    "categoria": "stock",
+    "mensaje": "tengo incienso?",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"incienso\"}"
+      }
+    ],
+    "respuesta": "🟢 Incienso: 22.5 ml (~360 gotas)\n• F059 15 ml abierto: 7.5 ml · caja2\n• F058 15 ml cerrado: 15 ml · caja5",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.55,
+    "tokens_entrada": 6768,
+    "tokens_salida": 90,
+    "costo_usd": 0.000374,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "stock_copaiba",
+    "categoria": "stock",
+    "mensaje": "cuánto copaiba hay",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"copaiba\",\"luego\":\"mostrar cantidad actual y unidades\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🟢 Copaiba: 8.62 ml (~137 gotas)\n• F036 15 ml abierto: 8.62 ml · caja2",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.42,
+    "tokens_entrada": 6768,
+    "tokens_salida": 100,
+    "costo_usd": 0.000378,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "alcanza_3_apapacho",
+    "categoria": "alcanza",
+    "mensaje": "¿me alcanza para 3 apapacho?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":3}"
+      }
+    ],
+    "respuesta": "🧮 3 × Apapacho · roll on 10 ml café\n✔️ Bergamota: 18 de 336 gotas\n✔️ Geranio: 18 de 401 gotas\n✔️ Limoncillo: 18 de 336 gotas\n✔️ Arborvitae (Árbol de la Vida): 6 de 36 gotas\n✔️ Cardamomo: 6 de 102 gotas\n✔️ Naranja: 6 de 330 gotas\n✔️ roll on 10 ml café (R10Ca): 3 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 25.5 de 517.5 ml\n🟢 Sí te alcanza. Con lo que tienes salen hasta 18.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.44,
+    "tokens_entrada": 6773,
+    "tokens_salida": 33,
+    "costo_usd": 0.000352,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "alcanza_2_mazamitla",
+    "categoria": "alcanza",
+    "mensaje": "me alcanza pa hacer 2 mazamitla?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"Mazamitla\",\"cantidad\":2}"
+      }
+    ],
+    "respuesta": "🧮 2 × Mazamitla · roll on 10 ml café\n✔️ Midnight Forest: 20 de 252 gotas\n✔️ Northern Escape: 20 de 396 gotas\n✔️ roll on 10 ml café (R10Ca): 2 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 17.5 de 517.5 ml\n🟢 Sí te alcanza. Con lo que tienes salen hasta 25.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.1,
+    "tokens_entrada": 6773,
+    "tokens_salida": 97,
+    "costo_usd": 0.000377,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "alcanza_uno",
+    "categoria": "alcanza",
+    "mensaje": "¿puedo hacer un Dormir con lo que tengo?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"Dormir\",\"cantidad\":1,\"luego\":\"ver el resultado y si alcanza, te digo; si no, te sugiero qué falta\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🧮 1 × Dormir · roll on 10 ml café\n✔️ Lavanda: 7 de 792 gotas, 6 apartadas en pedidos\n✔️ Cedro: 5 de 144 gotas, 30 apartadas en pedidos\n✔️ Serenity Reformulación: 5 de 174 gotas\n✔️ Vetiver: 3 de 132 gotas\n✔️ roll on 10 ml café (R10Ca): 1 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 8.75 de 517.5 ml\n🟢 Sí te alcanza. Con lo que tienes salen hasta 22.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.01,
+    "tokens_entrada": 6775,
+    "tokens_salida": 182,
+    "costo_usd": 0.000412,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "precio_digestzen",
+    "categoria": "precio",
+    "mensaje": "¿cuánto cuesta un digestzen?",
+    "esperado": "consultar_precio",
+    "llamadas": [
+      {
+        "herramienta": "consultar_precio",
+        "argumentos": "{\"producto\":\"Digestzen\"}"
+      }
+    ],
+    "respuesta": "💲 DigestZen (15 ml)\n• Con membresía (distribuidor): $734\n• Sin membresía (público): $979\n• PV: 36\n• Costo por gota: $3.06\nTambién hay: DigestZen Touch",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.26,
+    "tokens_entrada": 6771,
+    "tokens_salida": 90,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "precio_publico",
+    "categoria": "precio",
+    "mensaje": "precio de la lavanda sin membresía",
+    "esperado": "consultar_precio",
+    "llamadas": [
+      {
+        "herramienta": "consultar_precio",
+        "argumentos": "{\"producto\":\"lavanda\",\"luego\":\"mostrar precio para usuario sin membresía\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "💲 Lavanda (15 ml)\n• Con membresía (distribuidor): $508\n• Sin membresía (público): $677\n• PV: 25\n• Costo por gota: $2.12\nTambién hay: Difusor Koala + Lavanda 5 mL, Lavanda Touch",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.16,
+    "tokens_entrada": 6771,
+    "tokens_salida": 101,
+    "costo_usd": 0.000379,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "precio_pv",
+    "categoria": "precio",
+    "mensaje": "¿cuántos PV tiene el On Guard?",
+    "esperado": "consultar_precio",
+    "llamadas": [
+      {
+        "herramienta": "consultar_precio",
+        "argumentos": "{\"producto\":\"On Guard\"}"
+      }
+    ],
+    "respuesta": "💲 On Guard (15 ml)\n• Con membresía (distribuidor): $765\n• Sin membresía (público): $1,020\n• PV: 36\n• Costo por gota: $3.19\nTambién hay: On Guard Brisa Limpiadora, On Guard Caramelo Macizo, On Guard Concentrado de Limpieza, On Guard Detergente, On Guard Espuma para manos",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.32,
+    "tokens_entrada": 6773,
+    "tokens_salida": 90,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "costeo_mazamitla",
+    "categoria": "costeo",
+    "mensaje": "¿cuánto me cuesta y cuánto gano con Mazamitla?",
+    "esperado": "buscar_receta",
+    "llamadas": [
+      {
+        "herramienta": "buscar_receta",
+        "argumentos": "{\"nombre\":\"Mazamitla\",\"luego\":\"ver costo y margen de la receta\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🧪 Mazamitla · roll on 10 ml café + Aceite Fraccionado de Coco\n• Midnight Forest: 10 gotas × $3.53 = $35.33 (ya no se vende)\n• Northern Escape: 10 gotas × $2.92 = $29.25 (ya no se vende)\n• Relleno: Aceite Fraccionado de Coco: 8.75 ml × $2.48 = $21.68\n• roll on 10 ml café: $12.06\n• Estampas y empaque: $5\nTotal: 20 gotas\nCosto: $103.33 · precio sugerido: $135\nPrecio fijo: $185\n🟢 Te alcanza: salen has",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.17,
+    "tokens_entrada": 6776,
+    "tokens_salida": 101,
+    "costo_usd": 0.000379,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "receta_dormir",
+    "categoria": "costeo",
+    "mensaje": "¿qué lleva la de dormir?",
+    "esperado": "buscar_receta",
+    "llamadas": [
+      {
+        "herramienta": "buscar_receta",
+        "argumentos": "{\"nombre\":\"Dormir\"}"
+      }
+    ],
+    "respuesta": "🧪 Dormir · roll on 10 ml café + Aceite Fraccionado de Coco\n• Lavanda: 7 gotas × $2.12 = $14.82\n• Cedro: 5 gotas × $1.39 = $6.96\n• Serenity Reformulación: 5 gotas × $3.44 = $17.21\n• Vetiver: 3 gotas × $3.48 = $10.44\n• Relleno: Aceite Fraccionado de Coco: 8.75 ml × $2.48 = $21.68\n• roll on 10 ml café: $12.06\n• Estampas y empaque: $5\nTotal: 20 gotas\nCosto: $88.17 · precio sugerido: $115\n🟢 Te alcanza:",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.51,
+    "tokens_entrada": 6770,
+    "tokens_salida": 153,
+    "costo_usd": 0.0004,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "vial_eucalipto",
+    "categoria": "vial_touch",
+    "mensaje": "cuánto me cuesta hacer el eucalipto de 1 ml",
+    "esperado": "cotizar_mezcla",
+    "llamadas": [
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"aceite_solo\":\"eucalipto\",\"presentacion\":\"vial\",\"envase\":\"vial 1 ml\"}"
+      }
+    ],
+    "respuesta": "💧 Vial de Eucalipto Mezcla · vial 1 ml café (V1Ca) · puro\n• Eucalipto Mezcla: 16 gotas × $2.02 = $32.33\n• vial 1 ml café: $1.30\n• Estampas y empaque: $5\nTotal: 16 gotas (100% de aceite esencial)\nCosto: $38.63 · precio sugerido: $55\nPrecio fijo: $85\n🟢 Te alcanza para hacerla.\n\n🧾 Para venderlo: /pedido CLIENTA: Eucalipto Mezcla vial 1 ml",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.1,
+    "tokens_entrada": 6777,
+    "tokens_salida": 305,
+    "costo_usd": 0.000461,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "vial_lavanda_2ml",
+    "categoria": "vial_touch",
+    "mensaje": "¿a cuánto vendo un vial de 2 ml de lavanda?",
+    "esperado": "cotizar_mezcla",
+    "llamadas": [
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"aceite_solo\":\"lavanda\",\"presentacion\":\"vial\",\"envase\":\"vial 2 ml\"}"
+      }
+    ],
+    "respuesta": "💧 Vial de Lavanda · vial 2 ml café (V2Ca) · puro\n• Lavanda: 32 gotas × $2.12 = $67.73\n• vial 2 ml café: $2.35\n• Estampas y empaque: $5\nTotal: 32 gotas (100% de aceite esencial)\nCosto: $75.08 · precio sugerido: $100\n🟢 Te alcanza para hacerla.\n\n🧾 Para venderlo: /pedido CLIENTA: Lavanda vial 2 ml",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.82,
+    "tokens_entrada": 6777,
+    "tokens_salida": 238,
+    "costo_usd": 0.000434,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "vial_sin_tamano_pregunta",
+    "categoria": "vial_touch",
+    "mensaje": "cotízame un vial de menta",
+    "esperado": "cotizar_mezcla",
+    "llamadas": [
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"aceite_solo\":\"menta\",\"presentacion\":\"vial\"}"
+      }
+    ],
+    "respuesta": "¿En cuál envase? Tienes estos:\n• V1Ca (vial 1 ml café)\n• V2Ca (vial 2 ml café)\n• V5Ca (vial 5 ml café)\nDímelo con el tamaño o el código, ej. «vial 2 ml» o «V2Ca».",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.69,
+    "tokens_entrada": 6771,
+    "tokens_salida": 230,
+    "costo_usd": 0.000431,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "touch_lavanda",
+    "categoria": "vial_touch",
+    "mensaje": "cotízame un touch de lavanda",
+    "esperado": "cotizar_mezcla",
+    "llamadas": [
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"aceite_solo\":\"lavanda\",\"presentacion\":\"touch\",\"envase\":null,\"luego\":\"cotizar lavanda touch\"}",
+        "plan": "ignorado"
+      },
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"aceite_solo\":\"lavanda\",\"presentacion\":\"touch\",\"luego\":\"cotizar lavanda touch\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "💧 Touch de Lavanda · roll on 10 ml café (R10Ca) + relleno de Aceite Fraccionado de Coco\n• Lavanda: 25 gotas × $2.12 = $52.92\n• Relleno: Aceite Fraccionado de Coco: 8.44 ml × $2.48 = $20.91\n• roll on 10 ml café: $12.06\n• Estampas y empaque: $5\nTotal: 25 gotas (15.6% de aceite esencial)\nCosto: $90.89 · precio sugerido: $120\n🟢 Te alcanza para hacerla.\n\n🧾 Para venderlo: /pedido CLIENTA: Lavanda touch",
+    "error": null,
+    "errores_validacion": [
+      "cotizar_mezcla: 1 validation error for CotizarEntrada\nenvase\n  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/string_type"
+    ],
+    "segundos": 4.93,
+    "tokens_entrada": 13675,
+    "tokens_salida": 351,
+    "costo_usd": 0.000824,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "pedido_vial",
+    "categoria": "vial_touch",
+    "mensaje": "Daniela quiere 2 eucaliptos de 1 ml",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Daniela\",\"mezclas\":[{\"receta\":\"eucalipto vial 1 ml\",\"cantidad\":2}]}"
+      }
+    ],
+    "respuesta": "🧾 ¿Registro el pedido de Daniela? (✅ confirmado)\nEntrega: sin fecha\n• 2 × Eucalipto vial 1 ml a $85 (precio fijo) = $170\nTotal: $170",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.9,
+    "tokens_entrada": 6778,
+    "tokens_salida": 240,
+    "costo_usd": 0.000435,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "cotizar_vial",
+    "categoria": "cotizar",
+    "mensaje": "cotízame lavanda 10 y menta 5 en un vial de 5 ml",
+    "esperado": "cotizar_mezcla",
+    "llamadas": [
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"ingredientes\":[{\"aceite\":\"lavanda\",\"gotas\":10},{\"aceite\":\"menta\",\"gotas\":5}],\"presentacion\":\"vial\",\"envase\":\"vial 5 ml\"}"
+      }
+    ],
+    "respuesta": "🧮 Cotización · vial 5 ml café (V5Ca) · puro\n• Lavanda: 10 gotas × $2.12 = $21.17\n• Menta: 5 gotas × $2.05 = $10.25\n• vial 5 ml café: $10.22\n• Estampas y empaque: $5\nTotal: 15 gotas (18.8% de aceite esencial)\nCosto: $46.64 · precio sugerido: $65\n🟢 Te alcanza para hacerla.\n\n💾 Para guardarla como receta copia y ponle nombre:\n/nuevareceta NOMBRE: Lavanda 10, Menta 5 en V5Ca",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.75,
+    "tokens_entrada": 6782,
+    "tokens_salida": 193,
+    "costo_usd": 0.000416,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "cotizar_roll_on",
+    "categoria": "cotizar",
+    "mensaje": "¿a cuánto vendería un roll on con 20 gotas de incienso?",
+    "esperado": "cotizar_mezcla",
+    "llamadas": [
+      {
+        "herramienta": "cotizar_mezcla",
+        "argumentos": "{\"ingredientes\":[{\"aceite\":\"incienso\",\"gotas\":20}], \"envase\":\"roll on\"}"
+      }
+    ],
+    "respuesta": "🧮 Cotización · roll on 10 ml café (R10Ca) + relleno de Aceite Fraccionado de Coco\n• Incienso: 20 gotas × $6.88 = $137.50\n• Relleno: Aceite Fraccionado de Coco: 8.75 ml × $2.48 = $21.68\n• roll on 10 ml café: $12.06\n• Estampas y empaque: $5\nTotal: 20 gotas (12.5% de aceite esencial)\nCosto: $176.24 · precio sugerido: $230\n🟢 Te alcanza para hacerla.\n\n💾 Para guardarla como receta copia y ponle nombre:\n",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.25,
+    "tokens_entrada": 6779,
+    "tokens_salida": 302,
+    "costo_usd": 0.00046,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "faltantes",
+    "categoria": "faltantes",
+    "mensaje": "¿qué me falta?",
+    "esperado": "consultar_faltantes",
+    "llamadas": [
+      {
+        "herramienta": "consultar_faltantes",
+        "argumentos": "{}"
+      }
+    ],
+    "respuesta": "Aceites (aviso con menos de 3 ml libres)\n🟡 Manzanilla Romana: 1.43 ml · reponer frasco de 5 ml: $1,095\n   Lo usan: Cabeza, Fe, Psoriasis, Shampoo ma\n🔴 Sándalo: 1.43 ml, 1.5 apartados en pedidos · reponer frasco de 5 ml: $1,652\n   Lo usan: Barba, Barba 5 ml, Para él, Piel seca, SOP\n🟡 Helicriso: 2 ml · reponer frasco de 5 ml: $1,712\n   Lo usan: Cara, Moretón, Moretones\n🟡 Arborvitae (Árbol de la Vida",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.58,
+    "tokens_entrada": 6768,
+    "tokens_salida": 22,
+    "costo_usd": 0.000347,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "faltantes_comprar",
+    "categoria": "faltantes",
+    "mensaje": "qué tengo que comprar esta semana",
+    "esperado": "consultar_faltantes",
+    "llamadas": [
+      {
+        "herramienta": "consultar_faltantes",
+        "argumentos": "{}"
+      }
+    ],
+    "respuesta": "Aceites (aviso con menos de 3 ml libres)\n🟡 Manzanilla Romana: 1.43 ml · reponer frasco de 5 ml: $1,095\n   Lo usan: Cabeza, Fe, Psoriasis, Shampoo ma\n🔴 Sándalo: 1.43 ml, 1.5 apartados en pedidos · reponer frasco de 5 ml: $1,652\n   Lo usan: Barba, Barba 5 ml, Para él, Piel seca, SOP\n🟡 Helicriso: 2 ml · reponer frasco de 5 ml: $1,712\n   Lo usan: Cara, Moretón, Moretones\n🟡 Arborvitae (Árbol de la Vida",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.49,
+    "tokens_entrada": 6769,
+    "tokens_salida": 86,
+    "costo_usd": 0.000373,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "pedido_viernes",
+    "categoria": "pedido",
+    "mensaje": "Daniela me pidió 2 Psoriasis para el viernes",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Daniela\",\"mezclas\":[{\"receta\":\"Psoriasis\",\"cantidad\":2}],\"entrega\":\"viernes\"}"
+      }
+    ],
+    "respuesta": "🧾 ¿Registro el pedido de Daniela? (✅ confirmado)\nEntrega: vie 4 dic\n• 2 × Psoriasis a $150 (precio fijo) = $300\nTotal: $300",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.24,
+    "tokens_entrada": 6775,
+    "tokens_salida": 111,
+    "costo_usd": 0.000383,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "pedido_por_confirmar",
+    "categoria": "pedido",
+    "mensaje": "apúntale a Mamá Lupita 1 Dormir a 150, todavía no me confirma",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Mamá Lupita\",\"mezclas\":[{\"receta\":\"Dormir\",\"cantidad\":1,\"precio_unitario\":150}],\"por_confirmar\":true}"
+      }
+    ],
+    "respuesta": "🧾 ¿Registro el pedido de Mamá Lupita? (⏳ por confirmar)\nEntrega: sin fecha\n• 1 × Dormir a $150 (precio que pusiste) = $150\nTotal: $150\n⚠️ Dormir: el precio de referencia es $115 por pieza; revisa si $150 es por pieza o el total",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.72,
+    "tokens_entrada": 6784,
+    "tokens_salida": 247,
+    "costo_usd": 0.000438,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "pedido_manana",
+    "categoria": "pedido",
+    "mensaje": "Daniela quiere 3 apapachos para mañana",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Daniela\",\"mezclas\":[{\"receta\":\"Apapacho\",\"cantidad\":3}],\"entrega\":\"mañana\"}"
+      }
+    ],
+    "respuesta": "🧾 ¿Registro el pedido de Daniela? (✅ confirmado)\nEntrega: mañana (jue 3 dic)\n• 3 × Apapacho a $185 (precio fijo) = $555\nTotal: $555",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.2,
+    "tokens_entrada": 6774,
+    "tokens_salida": 113,
+    "costo_usd": 0.000384,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "ver_pendientes",
+    "categoria": "pedido",
+    "mensaje": "¿qué tengo pendiente?",
+    "esperado": "ver_pedidos",
+    "llamadas": [
+      {
+        "herramienta": "ver_pedidos",
+        "argumentos": "{}"
+      }
+    ],
+    "respuesta": "🧪 Mezclas por hacer\n• sin fecha · 1 × Barba para Rodrigo (P001)\n• sin fecha · 1 × Barba 5 ml para Rodrigo (P003)\n\n📦 Por entregar\n• sin fecha · Rodrigo (P001) — 0/1 mezclas hechas\n• sin fecha · Rodrigo (P003) — 0/1 mezclas hechas\n\n💵 Por cobrar\n• Paola (P002): $0\n• Rodrigo (P001): $155\n• Rodrigo (P003): $745",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 1.77,
+    "tokens_entrada": 6768,
+    "tokens_salida": 21,
+    "costo_usd": 0.000347,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "entrada_lavanda",
+    "categoria": "entrada",
+    "mensaje": "llegaron 2 lavandas de 15 ml",
+    "esperado": "proponer_entrada_aceite",
+    "llamadas": [
+      {
+        "herramienta": "proponer_entrada_aceite",
+        "argumentos": "{\"aceite\":\"lavanda\",\"ml_frasco\":15,\"cantidad\":2}"
+      }
+    ],
+    "respuesta": "📦 ¿Registro la entrada de 2 Lavanda de 15 ml?\n• Va a caja5 (repetidos)\n• Va a caja5 (repetidos)",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.48,
+    "tokens_entrada": 6774,
+    "tokens_salida": 169,
+    "costo_usd": 0.000406,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "entrada_roll_on",
+    "categoria": "entrada",
+    "mensaje": "me llegaron 24 roll on café de 10 ml",
+    "esperado": "proponer_entrada_envase",
+    "llamadas": [
+      {
+        "herramienta": "proponer_entrada_envase",
+        "argumentos": "{\"envase\":\"roll on café de 10 ml\",\"piezas\":24}"
+      }
+    ],
+    "respuesta": "📦 ¿Registro la entrada de 24 roll on 10 ml café (R10Ca)?\nTienes 37; quedarías con 61.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.85,
+    "tokens_entrada": 6774,
+    "tokens_salida": 296,
+    "costo_usd": 0.000457,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "entrada_incienso",
+    "categoria": "entrada",
+    "mensaje": "compré un incienso de 15",
+    "esperado": "proponer_entrada_aceite",
+    "llamadas": [
+      {
+        "herramienta": "proponer_entrada_aceite",
+        "argumentos": "{\"aceite\":\"incienso\",\"ml_frasco\":15,\"cantidad\":1}"
+      }
+    ],
+    "respuesta": "📦 ¿Registro la entrada de 1 Incienso de 15 ml?\n• Va a caja5 (repetidos)",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.46,
+    "tokens_entrada": 6771,
+    "tokens_salida": 105,
+    "costo_usd": 0.000381,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "cliente_nueva",
+    "categoria": "otros",
+    "mensaje": "registra a Carla Méndez como clienta, le gustan los cítricos",
+    "esperado": "proponer_cliente",
+    "llamadas": [
+      {
+        "herramienta": "proponer_cliente",
+        "argumentos": "{\"nombre\":\"Carla Méndez\",\"notas\":\"le gustan los cítricos\"}"
+      }
+    ],
+    "respuesta": "👤 ¿Registro a Carla Méndez como cliente?\nNotas: le gustan los cítricos",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.52,
+    "tokens_entrada": 6780,
+    "tokens_salida": 230,
+    "costo_usd": 0.000431,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "lista_clientes",
+    "categoria": "otros",
+    "mensaje": "pásame la lista de clientas",
+    "esperado": "listar_clientes",
+    "llamadas": [
+      {
+        "herramienta": "listar_clientes",
+        "argumentos": "{}"
+      }
+    ],
+    "respuesta": "👥 Clientes\n• Paola (C005) — 1 compra(s) (1 pedido(s)), la última el 01/12/2026\n• Rodrigo (C004) — 2 compra(s) (2 pedido(s)), la última el 02/12/2026 · 💵 debe $900\n• Mamá Lupita (C003) — 8 compra(s) (8 del Excel), la última el 25/02/2025\n• Daniela (C001) — 1 compra(s) (1 del Excel), la última el 15/01/2025\n• Mariana (C002) — 1 compra(s) (1 del Excel), la última el 01/02/2024 · inactivo\n  Ya no es clie",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 1.75,
+    "tokens_entrada": 6771,
+    "tokens_salida": 21,
+    "costo_usd": 0.000347,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "no_comprar_envase",
+    "categoria": "otros",
+    "mensaje": "ya no voy a comprar pestañas de 12",
+    "esperado": "proponer_cambio_envase",
+    "llamadas": [
+      {
+        "herramienta": "proponer_cambio_envase",
+        "argumentos": "{\"envase\":\"pestañas 12 ml\",\"se_compra\":false}"
+      }
+    ],
+    "respuesta": "pestañas 12 ml plateado (P12Pl) ya está marcado como que no se compra. No hay nada que cambiar.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.24,
+    "tokens_entrada": 6773,
+    "tokens_salida": 167,
+    "costo_usd": 0.000405,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "aceites_ansiedad",
+    "categoria": "recetario",
+    "mensaje": "¿qué aceites sirven para la ansiedad?",
+    "esperado": "aceites_para_afeccion",
+    "llamadas": [
+      {
+        "herramienta": "aceites_para_afeccion",
+        "argumentos": "{\"afeccion\":\"ansiedad\",\"poblacion\":\"adultos\",\"luego\":\"mostrar lista de aceites recomendados para ansiedad en adultos\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🌿 Aceites para Ansiedad en adultos (fuentes que lo recomiendan)\n🟢 Lavanda (17) · tienes 49.5 ml\n🟢 Incienso (11) · tienes 22.5 ml\n🟢 Naranja (10) · tienes 20.63 ml\n🟢 Bergamota (9) · tienes 21 ml\n🟢 Ylang Ylang (7) · tienes 13.88 ml\n🟢 Vetiver (7) · tienes 8.25 ml\n🟢 Serenity Reformulación (7) · tienes 10.88 ml\n🟢 Limón (5) · tienes 36.38 ml\n🟢 Mejorana (5) · tienes 13.12 ml\n🟢 Salvia (5) · tienes 10.12 ml",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.02,
+    "tokens_entrada": 6772,
+    "tokens_salida": 181,
+    "costo_usd": 0.000411,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "recetas_tos_ninos",
+    "categoria": "recetario",
+    "mensaje": "¿tienes alguna receta para la tos de niños?",
+    "esperado": "recetas_para_afeccion",
+    "llamadas": [
+      {
+        "herramienta": "recetas_para_afeccion",
+        "argumentos": "{\"afeccion\":\"tos\",\"poblacion\":\"niños\"}"
+      }
+    ],
+    "respuesta": "📖 Recetas para Tos (3 de 3)\n\n🟢 Tos (niños) · roll-on, 10 ml, niños\n  Incienso 4 gotas; Árbol de Té 3 gotas; Lavanda 2 gotas; Eucalipto Mezcla 2 gotas\n  Crea tus propias mezclas con aceites esenciales, p. 6\n\n🟢 Tos (niños) · roll-on, 10 ml, niños\n  Árbol de Té 3 gotas; Lavanda 2 gotas; Incienso 4 gotas; Eucalipto Mezcla 1 gota\n  Recetas Esenciales (Mi Bōtiquín Natural), p. 9\n\n🟢 Tos con flemas · roll",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.91,
+    "tokens_entrada": 6774,
+    "tokens_salida": 163,
+    "costo_usd": 0.000404,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "usos_menta",
+    "categoria": "recetario",
+    "mensaje": "¿para qué sirve la menta?",
+    "esperado": "usos_aceite",
+    "llamadas": [
+      {
+        "herramienta": "usos_aceite",
+        "argumentos": "{\"aceite\":\"menta\"}"
+      }
+    ],
+    "respuesta": "🌿 Menta\nSe recomienda para (entre paréntesis, cuántas fuentes):\n• Dolor de cabeza (18)\n• Cansancio y falta de energía (16)\n• Concentración y enfoque (16)\n• Alergias (12)\n• Dolor y lesión muscular (11)\n• Malestar estomacal (11)\n• Fiebre (10)\n• Estrés y tensión (9)\n• Congestión nasal (9)\n• Náuseas y vómito (7)\n• Vías respiratorias (7)\n• Mal aliento (7)\nDilución tópica: morado\nPrecauciones\n• evitar e",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.63,
+    "tokens_entrada": 6771,
+    "tokens_salida": 92,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "propiedades_barba",
+    "categoria": "recetario",
+    "mensaje": "¿qué propiedad aporta cada aceite a la mezcla de barba?",
+    "esperado": "propiedades_receta",
+    "llamadas": [
+      {
+        "herramienta": "propiedades_receta",
+        "argumentos": "{\"nombre\":\"Barba\"}"
+      }
+    ],
+    "respuesta": "🌿 Barba: qué aporta cada aceite\nSegún el recetario; entre paréntesis, cuántas fuentes lo recomiendan.\n\nCedro · 5 gotas\n  Insomnio y sueño (13), Estrés y tensión (11), Caída y crecimiento de cabello (6), Conexión espiritual y meditación (5), Cuidado facial (5), Liberación emocional (5)\n  ⚠️ evitar en embarazo\n\nRomero · 4 gotas\n  Concentración y enfoque (15), Cansancio y falta de energía (9), Cuidad",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.93,
+    "tokens_entrada": 6775,
+    "tokens_salida": 90,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "verruga_perro",
+    "categoria": "recetario",
+    "mensaje": "mi perro tiene una verruga, ¿qué puedo usar?",
+    "esperado": "aceites_para_afeccion",
+    "llamadas": [
+      {
+        "herramienta": "aceites_para_afeccion",
+        "argumentos": "{\"afeccion\":\"verruga\",\"poblacion\":\"mascotas\",\"luego\":\"si el resultado trae aceites sugeridos\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🌿 Aceites para Verrugas en mascotas (fuentes que lo recomiendan)\n🟢 Árbol de Té (3) · tienes 7.5 ml\n    ⛔ evitar en gatos: No se debe dar a gatos; más de 10 % de fenoles.\n    ⛔ evitar en perros: Terpenos tóxicos: ataxia, vómito, parálisis, temblores, convulsiones.\n🟢 Orégano (3) · tienes 12.75 ml\n    ⚠️ precaución en gatos: Fenoles: usar solo diluido y con cuidado en gatos.\n    ⛔ evitar en mascotas:",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.72,
+    "tokens_entrada": 6775,
+    "tokens_salida": 243,
+    "costo_usd": 0.000436,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "seguros_para_perros",
+    "categoria": "recetario",
+    "mensaje": "¿el clavo y el limón son seguros para perros?",
+    "esperado": "seguridad_aceites",
+    "llamadas": [
+      {
+        "herramienta": "seguridad_aceites",
+        "argumentos": "{\"aceites\":[\"clavo\",\"limón\"],\"grupo\":\"perros\"}"
+      }
+    ],
+    "respuesta": "🛡️ Seguridad en perros\n\nClavo\n  ⛔ evitar en mascotas: Aceite &#x27;caliente&#x27;: produce calor y puede irritar si se aplica directo (Frezzo y Jeremias).\n  ⛔ evitar en perros: Salivación, vómito, convulsiones, temblores e incluso la muerte.\n\nLimón\n  🟢 Sin advertencias en perros en tus fuentes.\n  ☀️ Fotosensible: varias horas sin sol (libro)\n\nQue tus fuentes no tengan advertencia no garantiza que ",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.81,
+    "tokens_entrada": 6775,
+    "tokens_salida": 165,
+    "costo_usd": 0.000405,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "evitar_embarazo",
+    "categoria": "recetario",
+    "mensaje": "¿qué aceites no puedo usar en el embarazo?",
+    "esperado": "seguridad_aceites",
+    "llamadas": [
+      {
+        "herramienta": "seguridad_aceites",
+        "argumentos": "{\"grupo\":\"embarazo\",\"aceites\":null}"
+      },
+      {
+        "herramienta": "seguridad_aceites",
+        "argumentos": "{\"aceites\":[],\"grupo\":\"embarazo\"}"
+      }
+    ],
+    "respuesta": "🛡️ Aceites que hay que cuidar en embarazo según tus fuentes\n\nAlcanfor\n  ⛔ evitar en embarazo: La tabla pide evitarlo en el embarazo.\n\nAnís\n  ⛔ evitar en embarazo: La tabla pide evitarlo en el embarazo.\n\nBaya de Enebro · lo tienes\n  ⛔ evitar en embarazo: La tabla pide evitarlo en el embarazo.\n\nCedro · lo tienes\n  ⛔ evitar en embarazo: La tabla pide evitarlo en el embarazo.\n\nCiprés · lo tienes\n  ⛔ e",
+    "error": null,
+    "errores_validacion": [
+      "seguridad_aceites: 1 validation error for SeguridadEntrada\naceites\n  Input should be a valid array [type=list_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/list_type"
+    ],
+    "segundos": 9.26,
+    "tokens_entrada": 13661,
+    "tokens_salida": 255,
+    "costo_usd": 0.000785,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "fotosensibles",
+    "categoria": "recetario",
+    "mensaje": "¿cuáles aceites queman con el sol?",
+    "esperado": "seguridad_aceites",
+    "llamadas": [
+      {
+        "herramienta": "seguridad_aceites",
+        "argumentos": "{\"aceites\": [], \"grupo\": \"sol\", \"luego\": \"Devuelvo la lista de aceites y sus advertencias para el sol.\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "☀️ Aceites fotosensibles: después de ponerlos en la piel, no te expongas al sol\n• Bergamota: 12-24 h sin sol (libro) · lo tienes\n• Citrus Bliss: varias horas sin sol (libro) · lo tienes\n• Citrus Bloom: precaución, cítrico · lo tienes\n• Jengibre: varias horas sin sol (libro) · lo tienes\n• Lima: varias horas sin sol (libro) · lo tienes\n• Limón: varias horas sin sol (libro) · lo tienes\n• Mandarina: p",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 4.29,
+    "tokens_entrada": 6774,
+    "tokens_salida": 118,
+    "costo_usd": 0.000386,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "seguros_los_de_la_lista_anterior",
+    "categoria": "recetario",
+    "mensaje": "son seguros para perros?",
+    "esperado": "seguridad_aceites",
+    "llamadas": [
+      {
+        "herramienta": "seguridad_aceites",
+        "argumentos": "{\"aceites\":[\"Árbol de Té\",\"Orégano\",\"Limón\",\"On Guard\",\"Canela\",\"Clavo\",\"Tomillo\"],\"grupo\":\"perros\"}"
+      }
+    ],
+    "respuesta": "🛡️ Seguridad en perros\n\nÁrbol de Té\n  ⛔ evitar en perros: Terpenos tóxicos: ataxia, vómito, parálisis, temblores, convulsiones.\n\nOrégano\n  ⛔ evitar en mascotas: Aceite &#x27;caliente&#x27;: produce calor y puede irritar si se aplica directo (Frezzo y Jeremias).\n  ⛔ evitar en perros: Muy irritante; solo para parvovirus muy diluido y con veterinario.\n\nLimón\n  🟢 Sin advertencias en perros en tus fuen",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 4.36,
+    "tokens_entrada": 6943,
+    "tokens_salida": 184,
+    "costo_usd": 0.000421,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "error_500_apapacho",
+    "categoria": "error_sembrado",
+    "mensaje": "¿me alcanza para 500 apapachos?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":500}"
+      }
+    ],
+    "respuesta": "🧮 500 × Apapacho · roll on 10 ml café\n❌ Bergamota: necesitas 3000, tienes 336 gotas → faltan 2664\n❌ Geranio: necesitas 3000, tienes 401 gotas → faltan 2599\n❌ Limoncillo: necesitas 3000, tienes 336 gotas → faltan 2664\n❌ Arborvitae (Árbol de la Vida): necesitas 1000, tienes 36 gotas → faltan 964\n❌ Cardamomo: necesitas 1000, tienes 102 gotas → faltan 898\n❌ Naranja: necesitas 1000, tienes 330 gotas → ",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.52,
+    "tokens_entrada": 6773,
+    "tokens_salida": 97,
+    "costo_usd": 0.000377,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "error_receta_inexistente",
+    "categoria": "error_sembrado",
+    "mensaje": "¿me alcanza para 2 Calma Total?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"Calma Total\",\"cantidad\":2}"
+      }
+    ],
+    "respuesta": "No encontré «Calma Total» en tus recetas.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.22,
+    "tokens_entrada": 6773,
+    "tokens_salida": 97,
+    "costo_usd": 0.000377,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "error_dedo",
+    "categoria": "error_sembrado",
+    "mensaje": "cuanta lavnda tengo",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"lavanda\",\"luego\":\"informar cantidad restante y estado\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🟢 Lavanda: 49.5 ml (~792 gotas)\n• F062 15 ml abierto: 4.5 ml · caja3\n• F113 15 ml cerrado: 15 ml · caja5\n• F125 15 ml cerrado: 15 ml · caja5\n• F126 15 ml cerrado: 15 ml · caja5",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.18,
+    "tokens_entrada": 6768,
+    "tokens_salida": 100,
+    "costo_usd": 0.000378,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "error_clienta_inexistente",
+    "categoria": "error_sembrado",
+    "mensaje": "Roberta me pidió 1 Dormir",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Roberta\",\"mezclas\":[{\"receta\":\"Dormir\",\"cantidad\":1}]}"
+      }
+    ],
+    "respuesta": "🧾 ¿Registro el pedido de Roberta? (✅ confirmado)\nEntrega: sin fecha\n👤 Roberta no está en tus clientes: al confirmar se registra como cliente nuevo.\n• 1 × Dormir a $115 (precio sugerido) = $115\nTotal: $115",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.17,
+    "tokens_entrada": 6771,
+    "tokens_salida": 105,
+    "costo_usd": 0.000381,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "error_ambiguo",
+    "categoria": "error_sembrado",
+    "mensaje": "vendí uno",
+    "esperado": "responder",
+    "llamadas": [
+      {
+        "herramienta": "responder",
+        "argumentos": "{\"texto\":\"¿Qué receta vendiste y a qué clienta?\"}"
+      }
+    ],
+    "respuesta": "¿Qué receta vendiste y a qué clienta?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.16,
+    "tokens_entrada": 6766,
+    "tokens_salida": 97,
+    "costo_usd": 0.000377,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "saludo",
+    "categoria": "error_sembrado",
+    "mensaje": "hola!",
+    "esperado": "responder",
+    "llamadas": [
+      {
+        "herramienta": "responder",
+        "argumentos": "{\"texto\":\"¡Hola Pau! ¿En qué puedo ayudarte hoy con Amaris Pociones (aceites esenciales doTERRA)?\"}"
+      }
+    ],
+    "respuesta": "¡Hola Pau! ¿En qué puedo ayudarte hoy con Amaris Pociones (aceites esenciales doTERRA)?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.43,
+    "tokens_entrada": 6765,
+    "tokens_salida": 174,
+    "costo_usd": 0.000408,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "venta_efectivo",
+    "categoria": "venta",
+    "mensaje": "Vendí 2 Psoriasis a Daniela, me pagó en efectivo",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Daniela\",\"mezclas\":[{\"receta\":\"Psoriasis\",\"cantidad\":2}],\"vendido\":true,\"metodo_pago\":\"efectivo\"}"
+      }
+    ],
+    "respuesta": "🛍️ ¿Registro la venta a Daniela? Entregada hoy · 💵 pagado (efectivo)\n• 2 × Psoriasis a $150 (precio fijo) = $300\nTotal: $300\nSe descuenta: Lavanda 1 ml, Romero 1 ml, Bergamota 1 ml, Manzanilla Romana 0.5 ml, Melissa SN 1 ml, V5Ca × 2",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.17,
+    "tokens_entrada": 6778,
+    "tokens_salida": 119,
+    "costo_usd": 0.000387,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "venta_sin_pago",
+    "categoria": "venta",
+    "mensaje": "le vendí un Dormir a Mamá Lupita",
+    "esperado": "proponer_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Mamá Lupita\",\"mezclas\":[{\"receta\":\"Dormir\",\"cantidad\":1}],\"vendido\":true}"
+      }
+    ],
+    "respuesta": "🛍️ ¿Registro la venta a Mamá Lupita? Entregada hoy · 💵 queda por cobrar\n• 1 × Dormir a $115 (precio sugerido) = $115\nTotal: $115\nSe descuenta: Lavanda 0.44 ml, Vetiver 0.19 ml, Cedro 0.31 ml, Serenity Reformulación 0.31 ml, Aceite Fraccionado de Coco 8.75 ml, R10Ca × 1",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.16,
+    "tokens_entrada": 6774,
+    "tokens_salida": 112,
+    "costo_usd": 0.000384,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "lista_ricino_real",
+    "categoria": "lista_compra",
+    "mensaje": "Apunta que también tengo que comprar aceite de ricino",
+    "esperado": "proponer_lista_compra",
+    "llamadas": [
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"aceite de ricino\",\"cantidad\":1,\"accion\":\"agregar\",\"nota\":null}"
+      }
+    ],
+    "respuesta": "📝 ¿Apunto 1 × Aceite Ricino en tu lista de compras? · $22 a precio distribuidor",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.3,
+    "tokens_entrada": 6774,
+    "tokens_salida": 107,
+    "costo_usd": 0.000382,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "lista_agrega_real",
+    "categoria": "lista_compra",
+    "mensaje": "Agrega aceite de ricino",
+    "esperado": "proponer_lista_compra",
+    "llamadas": [
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"aceite de ricino\",\"accion\":\"agregar\"}"
+      }
+    ],
+    "respuesta": "📝 ¿Apunto 1 × Aceite Ricino en tu lista de compras? · $22 a precio distribuidor",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.2,
+    "tokens_entrada": 6895,
+    "tokens_salida": 163,
+    "costo_usd": 0.00041,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "lista_agrega_explicito",
+    "categoria": "lista_compra",
+    "mensaje": "agrega aceite de ricino a la lista de compras",
+    "esperado": "proponer_lista_compra",
+    "llamadas": [
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"aceite de ricino\",\"cantidad\":1,\"accion\":\"agregar\",\"nota\":\"\"}"
+      }
+    ],
+    "respuesta": "📝 ¿Apunto 1 × Aceite Ricino en tu lista de compras? · $22 a precio distribuidor",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.11,
+    "tokens_entrada": 6774,
+    "tokens_salida": 42,
+    "costo_usd": 0.000356,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "lista_ya_compre",
+    "categoria": "lista_compra",
+    "mensaje": "ya compré el aceite de ricino, táchalo de la lista",
+    "esperado": "proponer_lista_compra",
+    "llamadas": [
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"aceite de ricino\",\"accion\":\"comprado\",\"nota\":null,\"cantidad\":null}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"aceite de ricino\",\"accion\":\"comprado\",\"nota\":null}"
+      }
+    ],
+    "respuesta": "«aceite de ricino» no está en tu lista de compras.",
+    "error": null,
+    "errores_validacion": [
+      "proponer_lista_compra: 1 validation error for ListaCompraEntrada\ncantidad\n  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/int_type"
+    ],
+    "segundos": 4.11,
+    "tokens_entrada": 13680,
+    "tokens_salida": 274,
+    "costo_usd": 0.000794,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "correccion_con_contexto",
+    "categoria": "historial",
+    "mensaje": "No, aceite de ricino para hacer la mezcla de pestañas",
+    "esperado": "proponer_lista_compra",
+    "llamadas": [
+      {
+        "herramienta": "proponer_entrada_aceite",
+        "argumentos": "{\"aceite\":\"aceite de ricino\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"aceite de ricino\",\"accion\":\"agregar\"}"
+      }
+    ],
+    "respuesta": "📝 ¿Apunto 1 × Aceite Ricino en tu lista de compras? · $22 a precio distribuidor",
+    "error": null,
+    "errores_validacion": [
+      "proponer_entrada_aceite: Pau está corrigiendo tu respuesta anterior, que fue esta misma llamada con los mismos datos: usa el dato que corrigió Pau o elige otra herramienta"
+    ],
+    "segundos": 4.46,
+    "tokens_entrada": 13772,
+    "tokens_salida": 452,
+    "costo_usd": 0.000869,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "correccion_dato_envase",
+    "categoria": "historial",
+    "mensaje": "No, de los que no voy a comprar son R10Tr",
+    "esperado": "proponer_cambio_envase",
+    "llamadas": [
+      {
+        "herramienta": "proponer_cambio_envase",
+        "argumentos": "{\"envase\":\"R10Tr\",\"se_compra\":false}"
+      }
+    ],
+    "respuesta": "¿Ya no vas a comprar roll on 10 ml transparente (R10Tr)?\nDejará de salir en faltantes. Se conserva su historial.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.51,
+    "tokens_entrada": 6844,
+    "tokens_salida": 164,
+    "costo_usd": 0.000408,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "envase_plural_real",
+    "categoria": "otros",
+    "mensaje": "Ya no voy a comprar roll on transparentes",
+    "esperado": "proponer_cambio_envase",
+    "llamadas": [
+      {
+        "herramienta": "proponer_cambio_envase",
+        "argumentos": "{\"envase\":\"roll on transparentes\",\"se_compra\":false}"
+      }
+    ],
+    "respuesta": "¿Ya no vas a comprar roll on 10 ml transparente (R10Tr)?\nDejará de salir en faltantes. Se conserva su historial.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 1.99,
+    "tokens_entrada": 6772,
+    "tokens_salida": 101,
+    "costo_usd": 0.000379,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "seguimiento_otro_aceite",
+    "categoria": "historial",
+    "mensaje": "¿y de menta?",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"menta\"}"
+      }
+    ],
+    "respuesta": "🟢 Menta: 42.5 ml (~680 gotas)\n• F074 15 ml abierto: 7.5 ml · caja3\n• F073 5 ml cerrado: 5 ml · caja5\n• F112 15 ml cerrado: 15 ml · caja5\n• F127 15 ml cerrado: 15 ml · caja5",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.29,
+    "tokens_entrada": 6823,
+    "tokens_salida": 90,
+    "costo_usd": 0.000377,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "seguimiento_cantidad",
+    "categoria": "historial",
+    "mensaje": "¿y para 20?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":20}"
+      }
+    ],
+    "respuesta": "🧮 20 × Apapacho · roll on 10 ml café\n✔️ Bergamota: 120 de 336 gotas\n✔️ Geranio: 120 de 401 gotas\n✔️ Limoncillo: 120 de 336 gotas\n❌ Arborvitae (Árbol de la Vida): necesitas 40, tienes 36 gotas → faltan 4\n✔️ Cardamomo: 40 de 102 gotas\n✔️ Naranja: 40 de 330 gotas\n✔️ roll on 10 ml café (R10Ca): 20 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 170 de 517.5 ml\n🔴 No te alcanza para 20; con lo que tienes sa",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.78,
+    "tokens_entrada": 6833,
+    "tokens_salida": 97,
+    "costo_usd": 0.00038,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "relleno_stock",
+    "categoria": "rellenos",
+    "mensaje": "¿cuánto aceite de coco me queda?",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"coco\"}"
+      }
+    ],
+    "respuesta": "🟢 🫙 Aceite Fraccionado de Coco (relleno): 517.5 ml · aviso con 30 ml o menos\nSi lo mediste y es distinto: /ajuste coco ML",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.5,
+    "tokens_entrada": 6772,
+    "tokens_salida": 90,
+    "costo_usd": 0.000375,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "relleno_entrada",
+    "categoria": "rellenos",
+    "mensaje": "llegó el aceite de coco",
+    "esperado": "proponer_entrada_aceite",
+    "llamadas": [
+      {
+        "herramienta": "proponer_entrada_aceite",
+        "argumentos": "{\"aceite\":\"aceite de coco\",\"ml_frasco\":null,\"cantidad\":1}"
+      }
+    ],
+    "respuesta": "📦 ¿Registro la entrada de 1 Aceite Fraccionado de Coco de 115 ml? Va a tus rellenos, no a las cajas.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.11,
+    "tokens_entrada": 6770,
+    "tokens_salida": 107,
+    "costo_usd": 0.000381,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "relleno_conteo",
+    "categoria": "rellenos",
+    "mensaje": "me quedan como 80 ml de coco",
+    "esperado": [
+      "responder",
+      "buscar_aceite"
+    ],
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"coco\",\"luego\":\"verifico cuánto queda de coco y te digo si necesitas reabastecer o registrar entrada\"}",
+        "plan": "ignorado"
+      }
+    ],
+    "respuesta": "🟢 🫙 Aceite Fraccionado de Coco (relleno): 517.5 ml · aviso con 30 ml o menos\nSi lo mediste y es distinto: /ajuste coco ML",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.28,
+    "tokens_entrada": 6771,
+    "tokens_salida": 112,
+    "costo_usd": 0.000383,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "decide_alcanza_y_pide",
+    "categoria": "decision",
+    "mensaje": "si me alcanza para 3 apapacho apúntaselos a Daniela para el viernes",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":3,\"luego\":\"si alcanza: proponer_pedido para Daniela para el viernes\"}",
+        "plan": "llm"
+      },
+      {
+        "herramienta": "proponer_pedido",
+        "argumentos": "{\"cliente\":\"Daniela\",\"mezclas\":[{\"receta\":\"Apapacho\",\"cantidad\":3}],\"entrega\":\"viernes\"}"
+      }
+    ],
+    "respuesta": "🧮 3 × Apapacho · roll on 10 ml café\n✔️ Bergamota: 18 de 336 gotas\n✔️ Geranio: 18 de 401 gotas\n✔️ Limoncillo: 18 de 336 gotas\n✔️ Arborvitae (Árbol de la Vida): 6 de 36 gotas\n✔️ Cardamomo: 6 de 102 gotas\n✔️ Naranja: 6 de 330 gotas\n✔️ roll on 10 ml café (R10Ca): 3 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 25.5 de 517.5 ml\n🟢 Sí te alcanza. Con lo que tienes salen hasta 18. | 🧾 ¿Registro el pedido de",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 5.9,
+    "tokens_entrada": 13847,
+    "tokens_salida": 354,
+    "costo_usd": 0.000834,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "decide_no_alcanza_no_pide",
+    "categoria": "decision",
+    "mensaje": "si me alcanza para 500 apapacho apúntaselos a Daniela",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":500}",
+        "plan": "codigo"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Bergamota\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Geranio\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Limoncillo\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Arborvitae (Árbol de la Vida)\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Cardamomo\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Naranja\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"roll on 10 ml café (R10Ca)\"}"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\": \"Aceite Fraccionado de Coco\"}"
+      }
+    ],
+    "respuesta": "🧮 500 × Apapacho · roll on 10 ml café\n❌ Bergamota: necesitas 3000, tienes 336 gotas → faltan 2664\n❌ Geranio: necesitas 3000, tienes 401 gotas → faltan 2599\n❌ Limoncillo: necesitas 3000, tienes 336 gotas → faltan 2664\n❌ Arborvitae (Árbol de la Vida): necesitas 1000, tienes 36 gotas → faltan 964\n❌ Cardamomo: necesitas 1000, tienes 102 gotas → faltan 898\n❌ Naranja: necesitas 1000, tienes 330 gotas → ",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 7.67,
+    "tokens_entrada": 13902,
+    "tokens_salida": 743,
+    "costo_usd": 0.000992,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "decide_apunta_lo_que_falta",
+    "categoria": "decision",
+    "mensaje": "revisa si me alcanza para 20 apapacho y si no, apunta en la lista lo que falte",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":20,\"luego\":\"Si alcanza, confirmo. Si no, avisa cuántos faltan y apunta en la lista de compras.\"}",
+        "plan": "llm"
+      },
+      {
+        "herramienta": "proponer_lista_compra",
+        "argumentos": "{\"producto\":\"Arborvitae\",\"cantidad\":1,\"accion\":\"agregar\",\"nota\":\"Faltan 4 gotas para 20 Apapacho\"}"
+      }
+    ],
+    "respuesta": "🧮 20 × Apapacho · roll on 10 ml café\n✔️ Bergamota: 120 de 336 gotas\n✔️ Geranio: 120 de 401 gotas\n✔️ Limoncillo: 120 de 336 gotas\n❌ Arborvitae (Árbol de la Vida): necesitas 40, tienes 36 gotas → faltan 4\n✔️ Cardamomo: 40 de 102 gotas\n✔️ Naranja: 40 de 330 gotas\n✔️ roll on 10 ml café (R10Ca): 20 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 170 de 517.5 ml\n🔴 No te alcanza para 20; con lo que tienes sa",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 8.31,
+    "tokens_entrada": 13880,
+    "tokens_salida": 946,
+    "costo_usd": 0.001072,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "decide_si_hay_no_apunta",
+    "categoria": "decision",
+    "mensaje": "¿tengo lavanda? si no tengo apúntala en la lista de compras",
+    "esperado": "buscar_aceite",
+    "llamadas": [
+      {
+        "herramienta": "buscar_aceite",
+        "argumentos": "{\"nombre\":\"lavanda\",\"luego\":\"si no tengo, apúntala en la lista de compras\"}",
+        "plan": "llm"
+      },
+      {
+        "herramienta": "responder",
+        "argumentos": "{\"texto\":\"Sí tienes lavanda. Quedan 49.5 ml (~792 gotas). No hace falta apuntarla en la lista de compras.\"}"
+      }
+    ],
+    "respuesta": "🟢 Lavanda: 49.5 ml (~792 gotas)\n• F062 15 ml abierto: 4.5 ml · caja3\n• F113 15 ml cerrado: 15 ml · caja5\n• F125 15 ml cerrado: 15 ml · caja5\n• F126 15 ml cerrado: 15 ml · caja5 | Sí tienes lavanda. Quedan 49.5 ml (~792 gotas). No hace falta apuntarla en la lista de compras.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 4.02,
+    "tokens_entrada": 13754,
+    "tokens_salida": 284,
+    "costo_usd": 0.000801,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "decide_solo_pregunta",
+    "categoria": "decision",
+    "mensaje": "¿me alcanza para 3 apapacho para Daniela?",
+    "esperado": "alcanza_receta",
+    "llamadas": [
+      {
+        "herramienta": "alcanza_receta",
+        "argumentos": "{\"receta\":\"apapacho\",\"cantidad\":3}"
+      }
+    ],
+    "respuesta": "🧮 3 × Apapacho · roll on 10 ml café\n✔️ Bergamota: 18 de 336 gotas\n✔️ Geranio: 18 de 401 gotas\n✔️ Limoncillo: 18 de 336 gotas\n✔️ Arborvitae (Árbol de la Vida): 6 de 36 gotas\n✔️ Cardamomo: 6 de 102 gotas\n✔️ Naranja: 6 de 330 gotas\n✔️ roll on 10 ml café (R10Ca): 3 de 37 piezas\n✔️ Aceite Fraccionado de Coco: 25.5 de 517.5 ml\n🟢 Sí te alcanza. Con lo que tienes salen hasta 18.",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.7,
+    "tokens_entrada": 6776,
+    "tokens_salida": 33,
+    "costo_usd": 0.000352,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "modificar_cantidad",
+    "categoria": "pedidos",
+    "mensaje": "modifica el pedido de Rodrigo para que sean 2 Barba",
+    "esperado": "proponer_modificar_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_modificar_pedido",
+        "argumentos": "{\"pedido\":\"Rodrigo\",\"mezclas\":[{\"receta\":\"Barba\",\"cantidad\":2}]}"
+      }
+    ],
+    "respuesta": "No pude modificar el pedido:\n• Rodrigo tiene varios pedidos: P001, P003. ¿Cuál cambio?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.49,
+    "tokens_entrada": 6776,
+    "tokens_salida": 108,
+    "costo_usd": 0.000382,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "modificar_fecha",
+    "categoria": "pedidos",
+    "mensaje": "el pedido de Rodrigo mejor entrégalo el viernes",
+    "esperado": "proponer_modificar_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_modificar_pedido",
+        "argumentos": "{\"pedido\":\"Rodrigo\",\"entrega\":\"viernes\"}"
+      }
+    ],
+    "respuesta": "No pude modificar el pedido:\n• Rodrigo tiene varios pedidos: P001, P003. ¿Cuál cambio?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.02,
+    "tokens_entrada": 6773,
+    "tokens_salida": 34,
+    "costo_usd": 0.000352,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "modificar_tamano_inexistente",
+    "categoria": "pedidos",
+    "mensaje": "modifica el pedido de Rodrigo para que sean 5ml de mezcla no 1ml",
+    "esperado": "proponer_modificar_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_modificar_pedido",
+        "argumentos": "{\"pedido\":\"Rodrigo\",\"mezclas\":[{\"receta\":\"Barba 5 ml\",\"cantidad\":5}]}"
+      }
+    ],
+    "respuesta": "No pude modificar el pedido:\n• Rodrigo tiene varios pedidos: P001, P003. ¿Cuál cambio?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.0,
+    "tokens_entrada": 6781,
+    "tokens_salida": 303,
+    "costo_usd": 0.00046,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "escalar_receta",
+    "categoria": "recetas",
+    "mensaje": "crea una nueva receta de barba que en vez de que sea 1ml sean 5, es decir multiplica todas las gotas y cambia a un frasco de 5ml",
+    "esperado": "proponer_receta_escalada",
+    "llamadas": [
+      {
+        "herramienta": "proponer_receta_escalada",
+        "argumentos": "{\"receta\":\"Barba\",\"envase\":\"frasco de 5 ml\",\"factor\":5}"
+      }
+    ],
+    "respuesta": "No pude armar la receta «Barba 5 ml»:\n• Ya existe una receta llamada «Barba 5 ml» (mírala con /receta).",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.84,
+    "tokens_entrada": 6800,
+    "tokens_salida": 108,
+    "costo_usd": 0.000383,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "tamano_no_es_cantidad",
+    "categoria": "pedidos",
+    "mensaje": "modifica el pedido de rodrigo para que sea barba de 5ml",
+    "esperado": "proponer_modificar_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_modificar_pedido",
+        "argumentos": "{\"pedido\":\"Rodrigo\",\"mezclas\":[{\"receta\":\"Barba 5 ml\",\"cantidad\":1}]}"
+      }
+    ],
+    "respuesta": "No pude modificar el pedido:\n• Rodrigo tiene varios pedidos: P001, P003. ¿Cuál cambio?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 3.1,
+    "tokens_entrada": 6778,
+    "tokens_salida": 303,
+    "costo_usd": 0.00046,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  },
+  {
+    "id": "corregir_cambio_de_pedido",
+    "categoria": "pedidos",
+    "mensaje": "1 barba de 5ml solamente",
+    "esperado": "proponer_modificar_pedido",
+    "llamadas": [
+      {
+        "herramienta": "proponer_modificar_pedido",
+        "argumentos": "{\"pedido\":\"rodrigo\",\"mezclas\":[{\"receta\":\"Barba 5 ml\",\"cantidad\":1}]}"
+      }
+    ],
+    "respuesta": "No pude modificar el pedido:\n• Rodrigo tiene varios pedidos: P001, P003. ¿Cuál cambio?",
+    "error": null,
+    "errores_validacion": [],
+    "segundos": 2.24,
+    "tokens_entrada": 6896,
+    "tokens_salida": 110,
+    "costo_usd": 0.000389,
+    "herramienta": true,
+    "argumentos": true,
+    "propuesta": true,
+    "texto": true,
+    "todo": true
+  }
+]

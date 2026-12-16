@@ -1,0 +1,38 @@
+[project]
+name = "amaris"
+version = "0.1.0"
+description = "Agente de inventario y recetas de Amaris Pociones"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.7",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+    "pdfplumber>=0.11",
+    "python-dotenv>=1.0",
+    "psycopg[binary]>=3.2",
+    "tzdata>=2026.6",
+]
+
+[project.optional-dependencies]
+bot = [
+    "python-telegram-bot>=21",
+    "openai>=1.40",
+    "modal>=1.6.4",
+    "fastapi[standard]>=0.115",
+    "pyyaml>=6.0.3",
+]
+web = [
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

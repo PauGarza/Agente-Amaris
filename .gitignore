@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+data/
+~$*.xlsx
+
+BITACORA.md
+CLAUDE.md
+PROYECTO.md
+
+img/
+
+presentacion/guion_video.*
+presentacion/logos/

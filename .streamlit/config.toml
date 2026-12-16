@@ -1,0 +1,16 @@
+# Colores de la marca Amaris Pociones:
+# morado #734A7D · lila #BD8BCA · lila claro #C994D6 · ciruela #815F8A · berenjena #45334A
+# beige #C7BA99 · menta #77C9AC · verde #507D6D · rosa viejo #A57980
+
+[theme]
+base = "light"
+primaryColor = "#734A7D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1EA"
+textColor = "#45334A"
+linkColor = "#507D6D"
+borderColor = "#E4DCEB"
+baseRadius = "0.6rem"
+
+[browser]
+gatherUsageStats = false
